@@ -605,6 +605,6 @@ If a channel is empty, _receiving_from_a_channel_blocks_.
 
 * What next?
 
-Learn Go in your browser at [[tour.golang.org]]
+Learn Go in your browser at [[https://tour.golang.org][tour.golang.org]]
 
-Visit the web page at [[golang.org]]
+Visit the web page at [[https://golang.org][golang.org]]

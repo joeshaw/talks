@@ -400,9 +400,9 @@ from a channel blocks until something sends to it.
 
 Ask me questions!
 
-Learn more about the language: [[golang.org]]
+Learn more about the language: [[https://golang.org][golang.org]]
 
-Take a tour of the language in your browser: [[tour.golang.org]]
+Take a tour of the language in your browser: [[https://tour.golang.org][tour.golang.org]]
 
 You can become productive in Go in days.
 
